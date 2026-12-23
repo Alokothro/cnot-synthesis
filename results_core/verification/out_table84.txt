@@ -1,0 +1,11 @@
+n=3: fixed 100 solved 3.50 vs 3.56 (1.7% fewer, longer on 0); vs Qiskit 4.00 (12%, longer 0); free 100 solved 2.72
+n=4: fixed 100 solved 6.72 vs 7.53 (10.8% fewer, longer on 0); vs Qiskit 8.57 (22%, longer 0); free 100 solved 5.22
+n=5: fixed 100 solved 12.16 vs 15.31 (20.6% fewer, longer on 0); vs Qiskit 18.21 (33%, longer 0); free 100 solved 9.69
+n=6: fixed 100 solved 18.30 vs 24.32 (24.8% fewer, longer on 0); vs Qiskit 29.70 (38%, longer 0); free 100 solved 13.62
+n=7: fixed 100 solved 25.66 vs 36.84 (30.3% fewer, longer on 0); vs Qiskit 45.53 (44%, longer 0); free 100 solved 19.97
+n=8: fixed 100 solved 33.97 vs 51.86 (34.5% fewer, longer on 0); vs Qiskit 64.27 (47%, longer 0); free 100 solved 27.15
+n=9: fixed 100 solved 51.78 vs 69.24 (25.2% fewer, longer on 2); vs Qiskit 87.58 (41%, longer 0); free 100 solved 42.73
+n=9_hybrid: fixed 100 solved 50.63 vs 69.24 (26.9% fewer, longer on 0); vs Qiskit 87.58 (42%, longer 0); free 100 solved 42.62
+n=10: fixed 99 solved 81.16 vs 91.45 (11.3% fewer, longer on 21); vs Qiskit 114.66 (29%, longer 4); free 100 solved 67.75
+n=10_hybrid_as_of_1533: fixed 100 solved 76.41 vs 91.56 (16.5% fewer, longer on 0); vs Qiskit 114.71 (33%, longer 0); free 100 solved 66.24
+1998 circuits verified as full 2^n x 2^n unitaries, worst error 1.5e-14

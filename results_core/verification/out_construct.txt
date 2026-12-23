@@ -1,0 +1,31 @@
+Parity Twine G_2: n, (CNOTs, depth, final order) vs n^2-1, 4n-4
+  3 (8, 8, [2, 1, 0]) True
+  4 (15, 12, [3, 2, 1, 0]) True
+  5 (24, 16, [4, 3, 2, 1, 0]) True
+  6 (35, 20, [5, 4, 3, 2, 1, 0]) True
+  n=3..60 all reversed order, n^2-1 CNOTs: True
+construction (n-1)^2+1 for n=4..150 (count, depth 4n-8, line only, all pairs, permutation): True
+identical to the shipped zz_line_construction for n=4..60: True
+n=3 shipped: (5, 5, [0, 2, 1])
+  construction final order n=4: [1, 0, 2, 3]
+  construction final order n=5: [2, 1, 0, 4, 3]
+  construction final order n=6: [3, 2, 1, 0, 4, 5]
+  construction final order n=7: [4, 3, 2, 1, 0, 6, 5]
+  construction final order n=8: [5, 4, 3, 2, 1, 0, 6, 7]
+  construction final order n=9: [6, 5, 4, 3, 2, 1, 0, 8, 7]
+  construction final order n=10: [7, 6, 5, 4, 3, 2, 1, 0, 8, 9]
+unitary error, construction n=4..9: ['2e-15', '3e-15', '4e-15', '5e-15', '7e-15', '2e-14']
+unitary error, Parity Twine n=3..9: ['2e-16', '2e-15', '2e-15', '6e-15', '4e-15', '8e-15', '1e-14']
+  n3_5cnot.pkl (5, 5, [0, 2, 1])
+  n4_9cnot.pkl (9, 9, [0, 1, 3, 2])
+  n5_15cnot.pkl (15, 13, [0, 1, 3, 4, 2])
+  n6_23cnot.pkl (23, 19, [0, 3, 1, 4, 5, 2])
+  n7_31cnot.pkl (31, 27, [0, 1, 2, 4, 3, 6, 5])
+  n8_43cnot.pkl (43, 37, [1, 2, 0, 3, 6, 4, 5, 7])
+  n9_55cnot.pkl (55, 42, [2, 3, 0, 4, 7, 1, 5, 6, 8])
+  n10_71cnot.pkl (71, 56, [2, 0, 5, 1, 3, 6, 7, 8, 4, 9])
+  n11_90cnot.pkl (90, 66, [0, 1, 2, 9, 7, 3, 6, 4, 10, 5, 8])
+  n12_114cnot.pkl (114, 72, [1, 0, 11, 2, 9, 7, 3, 6, 4, 10, 5, 8])
+  n13_137cnot.pkl (137, 76, [1, 0, 11, 12, 2, 9, 7, 3, 6, 4, 10, 5, 8])
+  n14_162cnot.pkl (162, 82, [1, 11, 0, 12, 13, 2, 9, 7, 3, 6, 4, 10, 5, 8])
+  n15_192cnot.pkl (192, 88, [0, 1, 13, 14, 11, 12, 2, 9, 7, 3, 6, 4, 10, 5, 8])

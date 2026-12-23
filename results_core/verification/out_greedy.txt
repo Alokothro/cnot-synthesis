@@ -1,0 +1,4 @@
+n=5: min(GJ, PMH) 10.38; with greedy 10.15; ours 8.07 (20% fewer, longer on 0); failed runs 0/640
+n=6: min(GJ, PMH) 15.75; with greedy 15.22; ours 10.80 (29% fewer, longer on 0); failed runs 0/640
+n=7: min(GJ, PMH) 21.20; with greedy 20.25; ours 14.00 (31% fewer, longer on 0); failed runs 0/640
+n=8: min(GJ, PMH) 27.45; with greedy 26.55; ours 17.48 (34% fewer, longer on 0); failed runs 0/640

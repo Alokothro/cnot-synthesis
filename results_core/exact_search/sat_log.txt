@@ -1,0 +1,15 @@
+[11-13 07:13] SAT certification (research/sat_check.py, PicoSAT via pycosat, counting constraints on)
+n=3, at most 4 CNOTs: UNSAT (161 vars, 632 clauses, 0.0s)
+n=3, at most 5 CNOTs: SAT, circuit with 5 CNOTs, independently verified=True (214 vars, 811 clauses, 0.0s)
+  CX(1,0) CX(2,1) CX(0,1) CX(2,1) CX(1,0)
+n=3: optimum 5 CERTIFIED by SAT
+n=4, at most 8 CNOTs: UNSAT (752 vars, 3,142 clauses, 0.0s)
+n=4, at most 9 CNOTs: SAT, circuit with 9 CNOTs, independently verified=True (889 vars, 3,614 clauses, 0.0s)
+  CX(2,3) CX(1,2) CX(0,1) CX(1,2) CX(3,2) CX(1,2) CX(0,1) CX(1,2) CX(2,3)
+n=4: optimum 9 CERTIFIED by SAT
+n=5, at most 14 CNOTs: UNSAT (2,776 vars, 11,712 clauses, 5.5s)
+n=5, at most 15 CNOTs: SAT, circuit with 15 CNOTs, independently verified=True (3,085 vars, 12,760 clauses, 2.7s)
+  CX(3,4) CX(2,3) CX(3,2) CX(1,2) CX(0,1) CX(1,2) CX(3,2) CX(4,3) CX(3,2) CX(1,2) CX(0,1) CX(3,2) CX(1,2) CX(2,3) CX(3,4)
+n=5: optimum 15 CERTIFIED by SAT
+[11-13 07:13] n=6
+[11-13 10:35] n=6 stopped after 3.4 h without an answer (PicoSAT; needs symmetry handling or a modern solver)

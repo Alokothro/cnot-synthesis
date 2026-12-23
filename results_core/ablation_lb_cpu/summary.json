@@ -1,0 +1,33 @@
+{
+ "source": "results/audit1204_ablation_lb_cpu/lb_n*/results.pkl (DeepXube 150e404, NO_MPS=1, graph.1B_1.0W, --max_itrs 100000); results/audit1203_same70_cpu (learned and UCS)",
+ "rows": [
+  {
+   "n": 5,
+   "targets": 30,
+   "lb_solved": 28,
+   "lb_exp": 15517.6,
+   "lb_gen": 310352.0,
+   "lb_time": 23.02091760635376,
+   "lb_time_max": 147.64134073257446,
+   "lb_cost_solved": 7.857142857142857,
+   "learned": {
+    "learned_solved": 30,
+    "learned_exp": 27.066666666666666,
+    "learned_gen": 541.3333333333334,
+    "learned_time": 0.04354077974955241,
+    "learned_cost_solved": 8.0
+   },
+   "ucs": {
+    "ucs_solved": 1,
+    "ucs_exp": 97543.46666666666,
+    "ucs_gen": 1950869.3333333333,
+    "ucs_time": 21.71388945579529
+   },
+   "lb_optimal": 28,
+   "learned_optimal": 30,
+   "ratio_exp": 573.3103448275863,
+   "ratio_gen": 573.3103448275862,
+   "ratio_time": 528.7208391482794
+  }
+ ]
+}

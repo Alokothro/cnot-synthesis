@@ -1,0 +1,6 @@
+n=3: 5 CNOTs; all-pairs exp(-i sum theta ZZ): True; with zero/negative angles and one-qubit Z terms: True; exp(-i t sum V n_i n_j) up to global phase: True; gates {'rz': 6, 'cx': 5}
+n=4: 9 CNOTs; all-pairs exp(-i sum theta ZZ): True; with zero/negative angles and one-qubit Z terms: True; exp(-i t sum V n_i n_j) up to global phase: True; gates {'rz': 10, 'cx': 9}
+n=5: 15 CNOTs; all-pairs exp(-i sum theta ZZ): True; with zero/negative angles and one-qubit Z terms: True; exp(-i t sum V n_i n_j) up to global phase: True; gates {'rz': 15, 'cx': 15}
+n=6: 23 CNOTs; all-pairs exp(-i sum theta ZZ): True; with zero/negative angles and one-qubit Z terms: True; exp(-i t sum V n_i n_j) up to global phase: True; gates {'cx': 23, 'rz': 21}
+n=7: 31 CNOTs; all-pairs exp(-i sum theta ZZ): True; with zero/negative angles and one-qubit Z terms: True; exp(-i t sum V n_i n_j) up to global phase: True; gates {'cx': 31, 'rz': 28}
+n=8: 43 CNOTs; all-pairs exp(-i sum theta ZZ): True; with zero/negative angles and one-qubit Z terms: True; exp(-i t sum V n_i n_j) up to global phase: True; gates {'cx': 43, 'rz': 36}

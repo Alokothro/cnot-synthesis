@@ -1,0 +1,1 @@
+n=7 line free order, Phi + symmetry, every circuit with <= 30 CNOTs exhausted: LB 31 (31,698,097 canonical states, 63s)

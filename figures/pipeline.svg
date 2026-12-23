@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 338" width="900" height="338" role="img" aria-labelledby="t d">
+<title id="t">Pipeline from problem instance to verified circuit</title>
+<desc id="d">Problem instance, DeepXube domain, heuristic network, batch-weighted A star search and resulting circuit, with training, lower bounds and verification feeding into them.</desc>
+<style>
+:root{--bg:#ffffff;--ink:#191919;--mut:#5c5c5c;--grid:#e6e6e6;--axis:#9aa0a6;--box:#f6f8fa;--line:#c9d1d9;
+--s1:#257de0;--s2:#f47230;--s3:#00b894;--s1ink:#191919}
+@media (prefers-color-scheme: dark){:root{--bg:#0d1117;--ink:#e6edf3;--mut:#9da7b1;--grid:#232a33;--axis:#6b7681;--box:#161b22;
+--line:#3d444d;--s1:#338ced;--s2:#e76624;--s3:#00a888}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:var(--ink)}
+.mut{fill:var(--mut)} .bg{fill:var(--bg)} .box{fill:var(--box);stroke:var(--line);stroke-width:1}
+.grid{stroke:var(--grid);stroke-width:1} .axis{stroke:var(--axis);stroke-width:1}
+.flow{stroke:var(--mut);stroke-width:1.5;fill:none}
+.s1{fill:var(--s1)} .s2{fill:var(--s2)} .s3{fill:var(--s3)} .s0{fill:var(--mut)}
+.l1{stroke:var(--s1)} .l2{stroke:var(--s2)} .l3{stroke:var(--s3)} .l0{stroke:var(--mut)}
+.ring{stroke:var(--bg);stroke-width:2}
+</style>
+<rect class="bg" x="0" y="0" width="900" height="338" rx="8"/>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" style="fill:var(--mut)"/></marker></defs>
+<rect class="box" x="16" y="66" width="150" height="92" rx="6"/>
+<text x="91.0" y="86" font-size="13" text-anchor="middle" font-weight="600" >Problem instance</text>
+<text x="91.0" y="106" font-size="11.5" class="mut" text-anchor="middle" >target G (stage 1)</text>
+<text x="91.0" y="123" font-size="11.5" class="mut" text-anchor="middle" >or terms P, final F</text>
+<text x="91.0" y="140" font-size="11.5" class="mut" text-anchor="middle" >(stage 2)</text>
+<rect class="box" x="196" y="66" width="152" height="92" rx="6"/>
+<text x="272.0" y="86" font-size="13" text-anchor="middle" font-weight="600" >DeepXube domain</text>
+<text x="272.0" y="106" font-size="11.5" class="mut" text-anchor="middle" >state A, or (A, R)</text>
+<text x="272.0" y="123" font-size="11.5" class="mut" text-anchor="middle" >CNOT actions, unit cost</text>
+<text x="272.0" y="140" font-size="11.5" class="mut" text-anchor="middle" >goal test on G or F</text>
+<rect class="box" x="378" y="66" width="172" height="92" rx="6"/>
+<text x="464.0" y="86" font-size="13" text-anchor="middle" font-weight="600" >Heuristic network</text>
+<text x="464.0" y="106" font-size="11.5" class="mut" text-anchor="middle" >input X, X⁻¹, terms</text>
+<text x="464.0" y="123" font-size="11.5" class="mut" text-anchor="middle" >h = LB + softplus(f)</text>
+<text x="464.0" y="140" font-size="11.5" class="mut" text-anchor="middle" >learned correction f</text>
+<rect class="box" x="580" y="66" width="152" height="92" rx="6"/>
+<text x="656.0" y="86" font-size="13" text-anchor="middle" font-weight="600" >Batch-weighted A*</text>
+<text x="656.0" y="106" font-size="11.5" class="mut" text-anchor="middle" >nodes ordered by</text>
+<text x="656.0" y="123" font-size="11.5" class="mut" text-anchor="middle" >W·g + h</text>
+<text x="656.0" y="140" font-size="11.5" class="mut" text-anchor="middle" >B nodes per step</text>
+<rect class="box" x="762" y="66" width="122" height="92" rx="6"/>
+<text x="823.0" y="86" font-size="13" text-anchor="middle" font-weight="600" >Circuit</text>
+<text x="823.0" y="106" font-size="11.5" class="mut" text-anchor="middle" >CNOT sequence</text>
+<text x="823.0" y="123" font-size="11.5" class="mut" text-anchor="middle" >rotations placed</text>
+<text x="823.0" y="140" font-size="11.5" class="mut" text-anchor="middle" >automatically</text>
+<path class="flow" d="M166,112 L194,112" marker-end="url(#a)"/>
+<path class="flow" d="M348,112 L376,112" marker-end="url(#a)"/>
+<path class="flow" d="M550,112 L578,112" marker-end="url(#a)"/>
+<path class="flow" d="M732,112 L760,112" marker-end="url(#a)"/>
+<rect class="box" x="378" y="216" width="172" height="92" rx="6"/>
+<text x="464.0" y="236" font-size="13" text-anchor="middle" font-weight="600" >Training</text>
+<text x="464.0" y="256" font-size="11.5" class="mut" text-anchor="middle" >random walks and structured</text>
+<text x="464.0" y="273" font-size="11.5" class="mut" text-anchor="middle" >instances, Bellman updates</text>
+<text x="464.0" y="290" font-size="11.5" class="mut" text-anchor="middle" >with bounded horizon</text>
+<rect class="box" x="196" y="216" width="152" height="92" rx="6"/>
+<text x="272.0" y="236" font-size="13" text-anchor="middle" font-weight="600" >Lower bounds</text>
+<text x="272.0" y="256" font-size="11.5" class="mut" text-anchor="middle" >LB: from the goal matrix</text>
+<text x="272.0" y="273" font-size="11.5" class="mut" text-anchor="middle" >Φ: for exact search</text>
+<text x="272.0" y="290" font-size="11.5" class="mut" text-anchor="middle" >both admissible</text>
+<rect class="box" x="580" y="216" width="304" height="92" rx="6"/>
+<text x="732.0" y="236" font-size="13" text-anchor="middle" font-weight="600" >Verification</text>
+<text x="732.0" y="256" font-size="11.5" class="mut" text-anchor="middle" >replay with independent code</text>
+<text x="732.0" y="273" font-size="11.5" class="mut" text-anchor="middle" >full 2ⁿ × 2ⁿ unitary, and where feasible</text>
+<text x="732.0" y="290" font-size="11.5" class="mut" text-anchor="middle" >exact search (certificate of optimality)</text>
+<path class="flow" d="M272,214 L272,160" marker-end="url(#a)"/>
+<path class="flow" d="M464,214 L464,160" marker-end="url(#a)"/>
+<path class="flow" d="M823,160 L823,214" marker-end="url(#a)"/>
+<text x="450.0" y="34" font-size="15" text-anchor="middle" font-weight="600" >From problem instance to verified circuit</text>
+</svg>

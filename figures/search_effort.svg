@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" width="820" height="330" role="img" aria-labelledby="t d">
+<title id="t">Generated nodes: learned heuristic versus uniform cost search on the same 70 targets</title>
+<desc id="d">For 5 to 8 qubits, the learned search generates about 541 to 7,241 nodes per target and solves all targets; uniform cost search generates 1.9 to 5.6 million nodes and stops at its limit, solving only one 5-qubit target.</desc>
+<style>
+:root{--bg:#ffffff;--ink:#191919;--mut:#5c5c5c;--grid:#e6e6e6;--axis:#9aa0a6;--box:#f6f8fa;--line:#c9d1d9;
+--s1:#257de0;--s2:#f47230;--s3:#00b894;--s1ink:#191919}
+@media (prefers-color-scheme: dark){:root{--bg:#0d1117;--ink:#e6edf3;--mut:#9da7b1;--grid:#232a33;--axis:#6b7681;--box:#161b22;
+--line:#3d444d;--s1:#338ced;--s2:#e76624;--s3:#00a888}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:var(--ink)}
+.mut{fill:var(--mut)} .bg{fill:var(--bg)} .box{fill:var(--box);stroke:var(--line);stroke-width:1}
+.grid{stroke:var(--grid);stroke-width:1} .axis{stroke:var(--axis);stroke-width:1}
+.flow{stroke:var(--mut);stroke-width:1.5;fill:none}
+.s1{fill:var(--s1)} .s2{fill:var(--s2)} .s3{fill:var(--s3)} .s0{fill:var(--mut)}
+.l1{stroke:var(--s1)} .l2{stroke:var(--s2)} .l3{stroke:var(--s3)} .l0{stroke:var(--mut)}
+.ring{stroke:var(--bg);stroke-width:2}
+</style>
+<rect class="bg" x="0" y="0" width="820" height="330" rx="8"/>
+<line class="grid" x1="150.0" y1="62.0" x2="150.0" y2="278.0" />
+<text x="150.0" y="296" font-size="11.5" class="mut" text-anchor="middle" >100</text>
+<line class="grid" x1="226.0" y1="62.0" x2="226.0" y2="278.0" />
+<text x="226.0" y="296" font-size="11.5" class="mut" text-anchor="middle" >1K</text>
+<line class="grid" x1="302.0" y1="62.0" x2="302.0" y2="278.0" />
+<text x="302.0" y="296" font-size="11.5" class="mut" text-anchor="middle" >10K</text>
+<line class="grid" x1="378.0" y1="62.0" x2="378.0" y2="278.0" />
+<text x="378.0" y="296" font-size="11.5" class="mut" text-anchor="middle" >100K</text>
+<line class="grid" x1="454.0" y1="62.0" x2="454.0" y2="278.0" />
+<text x="454.0" y="296" font-size="11.5" class="mut" text-anchor="middle" >1M</text>
+<line class="grid" x1="530.0" y1="62.0" x2="530.0" y2="278.0" />
+<text x="530.0" y="296" font-size="11.5" class="mut" text-anchor="middle" >10M</text>
+<text x="340.0" y="318" font-size="12" class="mut" text-anchor="middle" >Generated nodes per target (mean, log scale)</text>
+<text x="136" y="100.0" font-size="13" text-anchor="end" >5 qubits</text>
+<line class="axis" x1="205.7" y1="96.0" x2="476.1" y2="96.0" />
+<circle class="s1 ring" cx="205.7" cy="96.0" r="6"/>
+<circle class="l0" style="fill:var(--bg)" cx="476.1" cy="96.0" r="6" stroke-width="2"/>
+<text x="546" y="100.0" font-size="12" text-anchor="start" >learned 30/30 solved</text>
+<text x="546" y="116.0" font-size="12" class="mut" text-anchor="start" >UCS 1/30 solved</text>
+<text x="136" y="152.0" font-size="13" text-anchor="end" >6 qubits</text>
+<line class="axis" x1="246.5" y1="148.0" x2="490.3" y2="148.0" />
+<circle class="s1 ring" cx="246.5" cy="148.0" r="6"/>
+<circle class="l0" style="fill:var(--bg)" cx="490.3" cy="148.0" r="6" stroke-width="2"/>
+<text x="546" y="152.0" font-size="12" text-anchor="start" >learned 20/20 solved</text>
+<text x="546" y="168.0" font-size="12" class="mut" text-anchor="start" >UCS 0/20 solved</text>
+<text x="136" y="204.0" font-size="13" text-anchor="end" >7 qubits</text>
+<line class="axis" x1="267.9" y1="200.0" x2="501.4" y2="200.0" />
+<circle class="s1 ring" cx="267.9" cy="200.0" r="6"/>
+<circle class="l0" style="fill:var(--bg)" cx="501.4" cy="200.0" r="6" stroke-width="2"/>
+<text x="546" y="204.0" font-size="12" text-anchor="start" >learned 10/10 solved</text>
+<text x="546" y="220.0" font-size="12" class="mut" text-anchor="start" >UCS 0/10 solved</text>
+<text x="136" y="256.0" font-size="13" text-anchor="end" >8 qubits</text>
+<line class="axis" x1="291.3" y1="252.0" x2="510.9" y2="252.0" />
+<circle class="s1 ring" cx="291.3" cy="252.0" r="6"/>
+<circle class="l0" style="fill:var(--bg)" cx="510.9" cy="252.0" r="6" stroke-width="2"/>
+<text x="546" y="256.0" font-size="12" text-anchor="start" >learned 10/10 solved</text>
+<text x="546" y="272.0" font-size="12" class="mut" text-anchor="start" >UCS 0/10 solved</text>
+<circle class="s1" cx="156" cy="36" r="6"/>
+<text x="170" y="40" font-size="12.5" text-anchor="start" >learned heuristic</text>
+<circle class="l0" style="fill:var(--bg)" cx="326" cy="36" r="6" stroke-width="2"/>
+<text x="340" y="40" font-size="12.5" text-anchor="start" >uniform cost search, stopped after 100,000 expansions (lower bound)</text>
+<text x="16" y="20" font-size="14" text-anchor="start" font-weight="600" >Same 70 targets, same CPU</text>
+</svg>

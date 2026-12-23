@@ -1,0 +1,1 @@
+[11-15 20:09] SAT n=6 with CaDiCaL 1.9.5 (python-sat, zzresearch env)

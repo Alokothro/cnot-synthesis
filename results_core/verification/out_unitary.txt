@@ -1,0 +1,24 @@
+== negative controls (each must FAIL, i.e. give a large error or None)
+  Rz(theta) instead of Rz(2 theta): error 1.919
+  wrong final order assumed:         error 1.000
+  one CNOT removed:                  None
+  one needed CNOT pair removed:      None
+== positive control, textbook: CX Rz(2t) CX = exp(-i t ZZ): error 0.0e+00
+== saved best circuits data/zz_line_best (dense 2^n x 2^n unitary)
+  n= 3   5 CNOTs line=True error=4.7e-16 final order=[0, 2, 1] (0.0s)
+  n= 4   9 CNOTs line=True error=7.1e-16 final order=[0, 1, 3, 2] (0.0s)
+  n= 5  15 CNOTs line=True error=1.5e-15 final order=[0, 1, 3, 4, 2] (0.0s)
+  n= 6  23 CNOTs line=True error=5.3e-15 final order=[0, 3, 1, 4, 5, 2] (0.0s)
+  n= 7  31 CNOTs line=True error=7.8e-15 final order=[0, 1, 2, 4, 3, 6, 5] (0.0s)
+  n= 8  43 CNOTs line=True error=1.1e-14 final order=[1, 2, 0, 3, 6, 4, 5, 7] (0.0s)
+  n= 9  55 CNOTs line=True error=1.2e-14 final order=[2, 3, 0, 4, 7, 1, 5, 6, 8] (0.3s)
+  n=10  71 CNOTs line=True error=2.2e-14 final order=[2, 0, 5, 1, 3, 6, 7, 8, 4, 9] (1.3s)
+  n=11  90 CNOTs line=True error=1.8e-14 final order=[0, 1, 2, 9, 7, 3, 6, 4, 10, 5, 8] (2.1s)
+== README circuits
+  n=3 5 CNOTs error=3.6e-16 stars correct=-
+  n=6 23 CNOTs error=4.7e-15 stars correct=-
+  n=7 31 CNOTs error=4.5e-15 stars correct=True
+  n=6 23 CNOTs error=3.0e-15 stars correct=True
+  n=3 5 CNOTs error=6.5e-16 stars correct=True
+  n=4 9 CNOTs error=1.8e-15 stars correct=True
+  n=5 15 CNOTs error=2.7e-15 stars correct=True

@@ -1,0 +1,3 @@
+n=7 line, free order: is there a circuit with 30 CNOTs? (bounds <= 29 already excluded)
+  no solution with 30 CNOTs (31,698,097 canonical states with f <= 30)
+RESULT bound 30: optimum None (31,698,097 canonical states, 156s)

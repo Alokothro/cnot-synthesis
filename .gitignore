@@ -1,0 +1,9 @@
+# macOS and Python
+.DS_Store
+__pycache__/
+*.pyc
+
+# outputs of the commands in README.md
+results/
+models/*_retrained/
+*.gif

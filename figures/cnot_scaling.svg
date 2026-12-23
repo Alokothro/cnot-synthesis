@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 468" width="860" height="468" role="img" aria-labelledby="t d">
+<title id="t">CNOT counts of all-pairs ZZ circuits on a line, 3 to 15 qubits</title>
+<desc id="d">Best known circuits with any final qubit order: 5, 9, 15, 23, 31 (proven optimal for 3 to 7 qubits) then 43, 55, 71, 90, 114, 137, 162 and 192; circuits returning every qubit to its own wire: 6, 10, 16, 24 (proven) then 34, 46, 60 and 80; the construction (n-1) squared plus 1; and Parity Twine, n squared minus 1.</desc>
+<style>
+:root{--bg:#ffffff;--ink:#191919;--mut:#5c5c5c;--grid:#e6e6e6;--axis:#9aa0a6;--box:#f6f8fa;--line:#c9d1d9;
+--s1:#257de0;--s2:#f47230;--s3:#00b894;--s1ink:#191919}
+@media (prefers-color-scheme: dark){:root{--bg:#0d1117;--ink:#e6edf3;--mut:#9da7b1;--grid:#232a33;--axis:#6b7681;--box:#161b22;
+--line:#3d444d;--s1:#338ced;--s2:#e76624;--s3:#00a888}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:var(--ink)}
+.mut{fill:var(--mut)} .bg{fill:var(--bg)} .box{fill:var(--box);stroke:var(--line);stroke-width:1}
+.grid{stroke:var(--grid);stroke-width:1} .axis{stroke:var(--axis);stroke-width:1}
+.flow{stroke:var(--mut);stroke-width:1.5;fill:none}
+.s1{fill:var(--s1)} .s2{fill:var(--s2)} .s3{fill:var(--s3)} .s0{fill:var(--mut)}
+.l1{stroke:var(--s1)} .l2{stroke:var(--s2)} .l3{stroke:var(--s3)} .l0{stroke:var(--mut)}
+.ring{stroke:var(--bg);stroke-width:2}
+</style>
+<rect class="bg" x="0" y="0" width="860" height="468" rx="8"/>
+<line class="grid" x1="64.0" y1="412.0" x2="832.0" y2="412.0" />
+<text x="54" y="416.0" font-size="11.5" class="mut" text-anchor="end" >0</text>
+<line class="grid" x1="64.0" y1="360.7" x2="832.0" y2="360.7" />
+<text x="54" y="364.6666666666667" font-size="11.5" class="mut" text-anchor="end" >40</text>
+<line class="grid" x1="64.0" y1="309.3" x2="832.0" y2="309.3" />
+<text x="54" y="313.33333333333337" font-size="11.5" class="mut" text-anchor="end" >80</text>
+<line class="grid" x1="64.0" y1="258.0" x2="832.0" y2="258.0" />
+<text x="54" y="262.0" font-size="11.5" class="mut" text-anchor="end" >120</text>
+<line class="grid" x1="64.0" y1="206.7" x2="832.0" y2="206.7" />
+<text x="54" y="210.66666666666669" font-size="11.5" class="mut" text-anchor="end" >160</text>
+<line class="grid" x1="64.0" y1="155.3" x2="832.0" y2="155.3" />
+<text x="54" y="159.33333333333331" font-size="11.5" class="mut" text-anchor="end" >200</text>
+<line class="grid" x1="64.0" y1="104.0" x2="832.0" y2="104.0" />
+<text x="54" y="108.0" font-size="11.5" class="mut" text-anchor="end" >240</text>
+<text x="64.0" y="432" font-size="11.5" class="mut" text-anchor="middle" >3</text>
+<text x="128.0" y="432" font-size="11.5" class="mut" text-anchor="middle" >4</text>
+<text x="192.0" y="432" font-size="11.5" class="mut" text-anchor="middle" >5</text>
+<text x="256.0" y="432" font-size="11.5" class="mut" text-anchor="middle" >6</text>
+<text x="320.0" y="432" font-size="11.5" class="mut" text-anchor="middle" >7</text>
+<text x="384.0" y="432" font-size="11.5" class="mut" text-anchor="middle" >8</text>
+<text x="448.0" y="432" font-size="11.5" class="mut" text-anchor="middle" >9</text>
+<text x="512.0" y="432" font-size="11.5" class="mut" text-anchor="middle" >10</text>
+<text x="576.0" y="432" font-size="11.5" class="mut" text-anchor="middle" >11</text>
+<text x="640.0" y="432" font-size="11.5" class="mut" text-anchor="middle" >12</text>
+<text x="704.0" y="432" font-size="11.5" class="mut" text-anchor="middle" >13</text>
+<text x="768.0" y="432" font-size="11.5" class="mut" text-anchor="middle" >14</text>
+<text x="832.0" y="432" font-size="11.5" class="mut" text-anchor="middle" >15</text>
+<text x="448.0" y="454" font-size="12" class="mut" text-anchor="middle" >Qubits n</text>
+<text x="16" y="34" font-size="14" text-anchor="start" font-weight="600" >CNOTs for all n(n-1)/2 ZZ terms on a line</text>
+<polyline points="64.0,401.7 128.0,392.8 192.0,381.2 256.0,367.1 320.0,350.4 384.0,331.1 448.0,309.3 512.0,284.9 576.0,258.0 640.0,228.5 704.0,196.4 768.0,161.8 832.0,124.5" class="l0" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="128.0,399.2 192.0,390.2 256.0,378.6 320.0,364.5 384.0,347.8 448.0,328.6 512.0,306.8 576.0,282.4 640.0,255.4 704.0,225.9 768.0,193.8 832.0,159.2" class="l2" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="59.5,405.6 123.5,400.4 187.5,392.8 251.5,382.5 315.5,372.2 379.5,356.8 443.5,341.4 507.5,320.9 571.5,296.5 635.5,265.7 699.5,236.2 763.5,204.1 827.5,165.6" class="l1" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="68.5,404.3 132.5,399.2 196.5,391.5 260.5,381.2 324.5,368.4 388.5,353.0 452.5,335.0 516.5,309.3" class="l3" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<rect class="s3 ring" x="63.9" y="399.7" width="9.2" height="9.2"/>
+<rect class="s3 ring" x="127.9" y="394.6" width="9.2" height="9.2"/>
+<rect class="s3 ring" x="191.9" y="386.9" width="9.2" height="9.2"/>
+<rect class="s3 ring" x="255.9" y="376.6" width="9.2" height="9.2"/>
+<rect class="l3" style="fill:var(--bg)" x="319.9" y="363.8" width="9.2" height="9.2" stroke-width="2"/>
+<rect class="l3" style="fill:var(--bg)" x="383.9" y="348.4" width="9.2" height="9.2" stroke-width="2"/>
+<rect class="l3" style="fill:var(--bg)" x="447.9" y="330.4" width="9.2" height="9.2" stroke-width="2"/>
+<rect class="l3" style="fill:var(--bg)" x="511.9" y="304.7" width="9.2" height="9.2" stroke-width="2"/>
+<circle class="s1 ring" style="" cx="59.5" cy="405.6" r="4.6" stroke-width="2"/>
+<circle class="s1 ring" style="" cx="123.5" cy="400.4" r="4.6" stroke-width="2"/>
+<circle class="s1 ring" style="" cx="187.5" cy="392.8" r="4.6" stroke-width="2"/>
+<circle class="s1 ring" style="" cx="251.5" cy="382.5" r="4.6" stroke-width="2"/>
+<circle class="s1 ring" style="" cx="315.5" cy="372.2" r="4.6" stroke-width="2"/>
+<circle class="l1" style="fill:var(--bg)" cx="379.5" cy="356.8" r="4.6" stroke-width="2"/>
+<circle class="l1" style="fill:var(--bg)" cx="443.5" cy="341.4" r="4.6" stroke-width="2"/>
+<circle class="l1" style="fill:var(--bg)" cx="507.5" cy="320.9" r="4.6" stroke-width="2"/>
+<circle class="l1" style="fill:var(--bg)" cx="571.5" cy="296.5" r="4.6" stroke-width="2"/>
+<circle class="l1" style="fill:var(--bg)" cx="635.5" cy="265.7" r="4.6" stroke-width="2"/>
+<circle class="l1" style="fill:var(--bg)" cx="699.5" cy="236.2" r="4.6" stroke-width="2"/>
+<circle class="l1" style="fill:var(--bg)" cx="763.5" cy="204.1" r="4.6" stroke-width="2"/>
+<circle class="l1" style="fill:var(--bg)" cx="827.5" cy="165.6" r="4.6" stroke-width="2"/>
+<line class="l0" x1="72" y1="52" x2="98" y2="52" stroke-width="2"/>
+<text x="108" y="56" font-size="12" text-anchor="start" >Parity Twine, n² - 1 (ends with the order reversed)</text>
+<line class="l2" x1="72" y1="72" x2="98" y2="72" stroke-width="2"/>
+<text x="108" y="76" font-size="12" text-anchor="start" >our construction, (n - 1)² + 1 (any order)</text>
+<line class="l1" x1="472" y1="52" x2="498" y2="52" stroke-width="2"/>
+<circle class="l1" style="fill:var(--bg)" cx="485" cy="52" r="4.5" stroke-width="2"/>
+<text x="508" y="56" font-size="12" text-anchor="start" >best circuits found, any order</text>
+<line class="l3" x1="472" y1="72" x2="498" y2="72" stroke-width="2"/>
+<rect class="l3" style="fill:var(--bg)" x="480.2" y="67.2" width="9.6" height="9.6" stroke-width="2"/>
+<text x="508" y="76" font-size="12" text-anchor="start" >best circuits found, qubits on their own wires</text>
+<text x="832" y="34" font-size="11.5" class="mut" text-anchor="end" >filled marker: proven optimal</text>
+</svg>

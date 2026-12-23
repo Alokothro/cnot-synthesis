@@ -1,0 +1,161 @@
+deepxube solve --domain cnot.5n --fn heurv,cnot_resnet.512H_4B_bn,models/cnot5/heur.pt --pathfind graph.1B_1.0W --file data/ucs_subsets/cnot5_uniform_first30.pkl --results results/audit1203_same70_cpu/learned_n5 --redo
+device: cpu, devices: [], on_gpu: False
+FlatSGConcrete (name: flat_sg)
+HeurVNNetParC()
+CNOTResNet(
+  (one_hots): ModuleList(
+    (0-2): 3 x OneHot()
+  )
+  (heur): Sequential(
+    (0): Linear(in_features=51, out_features=512, bias=True)
+    (1): ReLU()
+    (2): ResnetModel(
+      (blocks): ModuleList(
+        (0-3): 4 x ModuleList(
+          (0): FullyConnectedModel(
+            (layers): ModuleList(
+              (0): ModuleList(
+                (0): Linear(in_features=512, out_features=512, bias=True)
+                (1): BatchNorm1d(512, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+                (2): ReLU()
+              )
+              (1): ModuleList(
+                (0): Linear(in_features=512, out_features=512, bias=True)
+                (1): BatchNorm1d(512, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+                (2): LinearAct()
+              )
+            )
+          )
+        )
+      )
+      (act_fns): ModuleList(
+        (0-3): 4 x ReLU()
+      )
+    )
+    (3): Linear(in_features=512, out_features=1, bias=True)
+  )
+)
+Number of trainable parameters: 2,136,577
+(name: heurv, nnet_input_name_args: flat_sg)
+PFNsHeurVC(heurv=<function NNetPar.get_nnet_fn.<locals>.nnet_fn at 0x10d15b760>)
+GraphSearchHeurNodeActsEnum(batch_size=1, weight=1.0, eps=0.0, finished_heur_thresh=None) (name: graph_v)
+State: 0, SolnCost: 9.00, # Nodes Gen: 780, Itrs: 39, Itrs/sec: 409.73, Solved: True, Time: 0.10
+Times - root: 0.00, heur: 0.09, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.09, num_itrs: 39
+Means - SolnCost: 9.00, # Nodes Gen: 780.00, Itrs: 39.00, Itrs/sec: 409.73, Solved: 100.00%, Time: 0.10
+
+State: 1, SolnCost: 9.00, # Nodes Gen: 360, Itrs: 18, Itrs/sec: 667.38, Solved: True, Time: 0.03
+Times - root: 0.00, heur: 0.02, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.03, num_itrs: 18
+Means - SolnCost: 9.00, # Nodes Gen: 570.00, Itrs: 28.50, Itrs/sec: 538.56, Solved: 100.00%, Time: 0.06
+
+State: 2, SolnCost: 8.00, # Nodes Gen: 220, Itrs: 11, Itrs/sec: 639.94, Solved: True, Time: 0.02
+Times - root: 0.00, heur: 0.02, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.02, num_itrs: 11
+Means - SolnCost: 8.67, # Nodes Gen: 453.33, Itrs: 22.67, Itrs/sec: 572.35, Solved: 100.00%, Time: 0.05
+
+State: 3, SolnCost: 5.00, # Nodes Gen: 180, Itrs: 9, Itrs/sec: 681.14, Solved: True, Time: 0.01
+Times - root: 0.00, heur: 0.01, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.01, num_itrs: 9
+Means - SolnCost: 7.75, # Nodes Gen: 385.00, Itrs: 19.25, Itrs/sec: 599.55, Solved: 100.00%, Time: 0.04
+
+State: 4, SolnCost: 8.00, # Nodes Gen: 300, Itrs: 15, Itrs/sec: 686.40, Solved: True, Time: 0.02
+Times - root: 0.00, heur: 0.02, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.02, num_itrs: 15
+Means - SolnCost: 7.80, # Nodes Gen: 368.00, Itrs: 18.40, Itrs/sec: 616.92, Solved: 100.00%, Time: 0.03
+
+State: 5, SolnCost: 8.00, # Nodes Gen: 1,060, Itrs: 53, Itrs/sec: 694.31, Solved: True, Time: 0.08
+Times - root: 0.00, heur: 0.07, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.08, num_itrs: 53
+Means - SolnCost: 7.83, # Nodes Gen: 483.33, Itrs: 24.17, Itrs/sec: 629.82, Solved: 100.00%, Time: 0.04
+
+State: 6, SolnCost: 8.00, # Nodes Gen: 220, Itrs: 11, Itrs/sec: 647.86, Solved: True, Time: 0.02
+Times - root: 0.00, heur: 0.02, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.02, num_itrs: 11
+Means - SolnCost: 7.86, # Nodes Gen: 445.71, Itrs: 22.29, Itrs/sec: 632.39, Solved: 100.00%, Time: 0.04
+
+State: 7, SolnCost: 9.00, # Nodes Gen: 820, Itrs: 41, Itrs/sec: 683.69, Solved: True, Time: 0.06
+Times - root: 0.00, heur: 0.05, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.06, num_itrs: 41
+Means - SolnCost: 8.00, # Nodes Gen: 492.50, Itrs: 24.62, Itrs/sec: 638.81, Solved: 100.00%, Time: 0.04
+
+State: 8, SolnCost: 10.00, # Nodes Gen: 2,220, Itrs: 111, Itrs/sec: 702.63, Solved: True, Time: 0.16
+Times - root: 0.00, heur: 0.14, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.16, num_itrs: 111
+Means - SolnCost: 8.22, # Nodes Gen: 684.44, Itrs: 34.22, Itrs/sec: 645.90, Solved: 100.00%, Time: 0.05
+
+State: 9, SolnCost: 8.00, # Nodes Gen: 400, Itrs: 20, Itrs/sec: 657.40, Solved: True, Time: 0.03
+Times - root: 0.00, heur: 0.03, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.03, num_itrs: 20
+Means - SolnCost: 8.20, # Nodes Gen: 656.00, Itrs: 32.80, Itrs/sec: 647.05, Solved: 100.00%, Time: 0.05
+
+State: 10, SolnCost: 9.00, # Nodes Gen: 940, Itrs: 47, Itrs/sec: 674.13, Solved: True, Time: 0.07
+Times - root: 0.00, heur: 0.06, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.07, num_itrs: 47
+Means - SolnCost: 8.27, # Nodes Gen: 681.82, Itrs: 34.09, Itrs/sec: 649.51, Solved: 100.00%, Time: 0.05
+
+State: 11, SolnCost: 9.00, # Nodes Gen: 680, Itrs: 34, Itrs/sec: 667.75, Solved: True, Time: 0.05
+Times - root: 0.00, heur: 0.05, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.05, num_itrs: 34
+Means - SolnCost: 8.33, # Nodes Gen: 681.67, Itrs: 34.08, Itrs/sec: 651.03, Solved: 100.00%, Time: 0.05
+
+State: 12, SolnCost: 6.00, # Nodes Gen: 260, Itrs: 13, Itrs/sec: 665.14, Solved: True, Time: 0.02
+Times - root: 0.00, heur: 0.02, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.02, num_itrs: 13
+Means - SolnCost: 8.15, # Nodes Gen: 649.23, Itrs: 32.46, Itrs/sec: 652.12, Solved: 100.00%, Time: 0.05
+
+State: 13, SolnCost: 8.00, # Nodes Gen: 240, Itrs: 12, Itrs/sec: 648.30, Solved: True, Time: 0.02
+Times - root: 0.00, heur: 0.02, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.02, num_itrs: 12
+Means - SolnCost: 8.14, # Nodes Gen: 620.00, Itrs: 31.00, Itrs/sec: 651.84, Solved: 100.00%, Time: 0.05
+
+State: 14, SolnCost: 9.00, # Nodes Gen: 280, Itrs: 14, Itrs/sec: 626.00, Solved: True, Time: 0.02
+Times - root: 0.00, heur: 0.02, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.02, num_itrs: 14
+Means - SolnCost: 8.20, # Nodes Gen: 597.33, Itrs: 29.87, Itrs/sec: 650.12, Solved: 100.00%, Time: 0.05
+
+State: 15, SolnCost: 9.00, # Nodes Gen: 240, Itrs: 12, Itrs/sec: 583.23, Solved: True, Time: 0.02
+Times - root: 0.00, heur: 0.02, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.02, num_itrs: 12
+Means - SolnCost: 8.25, # Nodes Gen: 575.00, Itrs: 28.75, Itrs/sec: 645.94, Solved: 100.00%, Time: 0.04
+
+State: 16, SolnCost: 8.00, # Nodes Gen: 360, Itrs: 18, Itrs/sec: 508.26, Solved: True, Time: 0.04
+Times - root: 0.00, heur: 0.03, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.04, num_itrs: 18
+Means - SolnCost: 8.24, # Nodes Gen: 562.35, Itrs: 28.12, Itrs/sec: 637.84, Solved: 100.00%, Time: 0.04
+
+State: 17, SolnCost: 10.00, # Nodes Gen: 3,020, Itrs: 151, Itrs/sec: 626.23, Solved: True, Time: 0.24
+Times - root: 0.00, heur: 0.22, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.01, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.24, num_itrs: 151
+Means - SolnCost: 8.33, # Nodes Gen: 698.89, Itrs: 34.94, Itrs/sec: 637.20, Solved: 100.00%, Time: 0.06
+
+State: 18, SolnCost: 8.00, # Nodes Gen: 220, Itrs: 11, Itrs/sec: 432.78, Solved: True, Time: 0.03
+Times - root: 0.00, heur: 0.02, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.03, num_itrs: 11
+Means - SolnCost: 8.32, # Nodes Gen: 673.68, Itrs: 33.68, Itrs/sec: 626.44, Solved: 100.00%, Time: 0.05
+
+State: 19, SolnCost: 6.00, # Nodes Gen: 180, Itrs: 9, Itrs/sec: 583.51, Solved: True, Time: 0.02
+Times - root: 0.00, heur: 0.01, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.02, num_itrs: 9
+Means - SolnCost: 8.20, # Nodes Gen: 649.00, Itrs: 32.45, Itrs/sec: 624.29, Solved: 100.00%, Time: 0.05
+
+State: 20, SolnCost: 6.00, # Nodes Gen: 260, Itrs: 13, Itrs/sec: 554.90, Solved: True, Time: 0.02
+Times - root: 0.00, heur: 0.02, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.02, num_itrs: 13
+Means - SolnCost: 8.10, # Nodes Gen: 630.48, Itrs: 31.52, Itrs/sec: 620.99, Solved: 100.00%, Time: 0.05
+
+State: 21, SolnCost: 7.00, # Nodes Gen: 480, Itrs: 24, Itrs/sec: 550.28, Solved: True, Time: 0.04
+Times - root: 0.00, heur: 0.04, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.04, num_itrs: 24
+Means - SolnCost: 8.05, # Nodes Gen: 623.64, Itrs: 31.18, Itrs/sec: 617.77, Solved: 100.00%, Time: 0.05
+
+State: 22, SolnCost: 9.00, # Nodes Gen: 300, Itrs: 15, Itrs/sec: 561.36, Solved: True, Time: 0.03
+Times - root: 0.00, heur: 0.02, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.03, num_itrs: 15
+Means - SolnCost: 8.09, # Nodes Gen: 609.57, Itrs: 30.48, Itrs/sec: 615.32, Solved: 100.00%, Time: 0.05
+
+State: 23, SolnCost: 7.00, # Nodes Gen: 160, Itrs: 8, Itrs/sec: 605.14, Solved: True, Time: 0.01
+Times - root: 0.00, heur: 0.01, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.01, num_itrs: 8
+Means - SolnCost: 8.04, # Nodes Gen: 590.83, Itrs: 29.54, Itrs/sec: 614.90, Solved: 100.00%, Time: 0.05
+
+State: 24, SolnCost: 8.00, # Nodes Gen: 440, Itrs: 22, Itrs/sec: 658.25, Solved: True, Time: 0.03
+Times - root: 0.00, heur: 0.03, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.03, num_itrs: 22
+Means - SolnCost: 8.04, # Nodes Gen: 584.80, Itrs: 29.24, Itrs/sec: 616.63, Solved: 100.00%, Time: 0.05
+
+State: 25, SolnCost: 7.00, # Nodes Gen: 480, Itrs: 24, Itrs/sec: 651.20, Solved: True, Time: 0.04
+Times - root: 0.00, heur: 0.03, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.04, num_itrs: 24
+Means - SolnCost: 8.00, # Nodes Gen: 580.77, Itrs: 29.04, Itrs/sec: 617.96, Solved: 100.00%, Time: 0.05
+
+State: 26, SolnCost: 8.00, # Nodes Gen: 360, Itrs: 18, Itrs/sec: 579.94, Solved: True, Time: 0.03
+Times - root: 0.00, heur: 0.03, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.03, num_itrs: 18
+Means - SolnCost: 8.00, # Nodes Gen: 572.59, Itrs: 28.63, Itrs/sec: 616.55, Solved: 100.00%, Time: 0.05
+
+State: 27, SolnCost: 8.00, # Nodes Gen: 380, Itrs: 19, Itrs/sec: 616.59, Solved: True, Time: 0.03
+Times - root: 0.00, heur: 0.03, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.03, num_itrs: 19
+Means - SolnCost: 8.00, # Nodes Gen: 565.71, Itrs: 28.29, Itrs/sec: 616.55, Solved: 100.00%, Time: 0.05
+
+State: 28, SolnCost: 9.00, # Nodes Gen: 240, Itrs: 12, Itrs/sec: 642.06, Solved: True, Time: 0.02
+Times - root: 0.00, heur: 0.02, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.02, num_itrs: 12
+Means - SolnCost: 8.03, # Nodes Gen: 554.48, Itrs: 27.72, Itrs/sec: 617.43, Solved: 100.00%, Time: 0.04
+
+State: 29, SolnCost: 7.00, # Nodes Gen: 160, Itrs: 8, Itrs/sec: 600.91, Solved: True, Time: 0.01
+Times - root: 0.00, heur: 0.01, pop_n: 0.00, ctx_up: 0.00, is_solved: 0.00, goal: 0.00, expand: 0.00, nodes: 0.00, up_inst: 0.00, filt: 0.00, cost: 0.00, pushpop: 0.00, pop_e: 0.00, set_next: 0.00, Tot: 0.01, num_itrs: 8
+Means - SolnCost: 8.00, # Nodes Gen: 541.33, Itrs: 27.07, Itrs/sec: 616.88, Solved: 100.00%, Time: 0.04
+
